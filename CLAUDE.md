@@ -25,3 +25,4 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Realtime: `list.service.ts` constructs a SignalR hub connection, but `startConnection()` is never called. Board updates instead poll: `views/board/Board.vue` calls `getDetail()` every 3s via `setInterval` (the "fake socket"). The interval is never cleared and `getDetail()` re-subscribes to `refetch$` on every call.
 - Styling: Tailwind CSS 2 via `@tailwindcss/postcss7-compat` (`tailwind.config.js`), plus SCSS in `src/assets/scss/` (`_main.scss` imported in main.ts). Vuetify and several drag-and-drop libraries are listed in package.json; check actual imports before assuming one is in use.
 - UI strings are hardcoded in English (no i18n). Some code comments are in Vietnamese.
+`
